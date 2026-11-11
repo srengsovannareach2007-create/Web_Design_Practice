@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .flexcontainer{
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            height: 100vh;
+            color: white;
+
+        }
+        header{
+            background-color: #1e90ff;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 0 #0077ea;
+        }
+        footer {
+            background-color: #4169e1;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 0 #1d44b8;
+        }
+
+        .main{
+            display: flex;
+            gap: 1rem;
+            flex-grow: 1;
+        }
+
+        .left-side{
+            background-color: #3cb371;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            flex-grow: 1;
+            box-shadow: 0 4px 0 #2f8d59;
+
+        }
+        .right-side{
+            background-color: #ff6347;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            width: 140px;
+            flex-shrink: 0;
+            box-shadow: 0 4px 0 #e02200;
+
+        }
+        .box-items{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .box{
+            background-color: #2f8d59;
+            border-radius: 0.5rem;
+            width: 60px;
+            padding: 1.5rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 0 #226741;
+        }
+
+        p{
+            margin: 0;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="flexcontainer">
+        <header>header</header>
+        <main class="main">
+            <div class="left-side">
+                <p>main</p>
+                <div class="box-items">
+                    <div class="box">item</div>
+                    <div class="box">item</div>
+                    <div class="box">item</div>
+                    <div class="box">item</div>
+                    <div class="box">item</div>
+                    <div class="box">item</div>
+                    <div class="box">item</div>
+                    <div class="box">item</div>
+                    <div class="box">item</div>
+                    <div class="box">item</div>
+                    <div class="box">item</div>
+
+                </div>
+            </div>
+            <div class="right-side">sidebar</div>
+        </main>
+        <footer>footer</footer>
+    </div>
+</body>
+</html>
