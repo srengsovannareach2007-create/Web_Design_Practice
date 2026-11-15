@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            font-family: sans-serif;
+        }
+        body{
+            background-color: #f0f2f5;
+        }
+
+        .container{
+            height: 100vh;
+            display: flex;
+        }
+        .sidebar{
+            flex: 0 0 200px;
+            background-color: black;
+            color: white;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .sidebar h2{
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .sidebar p{
+            color: #94a3b8;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+        }
+        .sidebar p:hover{
+            background-color: #334155;
+            color: white;
+            cursor: pointer;
+        }
+
+        .main-content{
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .top-header{
+            background-color: white;
+            padding: 15px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .search{
+            padding: 8px 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            width: 240px;
+        }
+
+        .content-body{
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .card-row{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .cardr1{
+            flex: 1 1 150px;
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+        }
+        .cardr1 h4{
+            font-size: 1rem;
+            color: #64748b;
+            margin-bottom: 6px;
+        }
+        .cardr1 p{
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #0f172a;
+        }
+        .task-container{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .task-panel{
+            flex: 2 1 350px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        
+        .reminder-panel {
+            flex: 1 1 200px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .task-item{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            background-color: #f8fafc;
+            border-radius: 6px;
+            font-size: 1rem;
+        }
+        .done-item{
+            text-decoration: line-through;
+            color: #94a3b8;
+        }
+        .tag{
+            margin-left: auto;
+            padding: 3px 8px;
+            font-size: 0.75rem;
+            border-radius: 4px;
+            background-color: #e2e8f0;
+            color: #475569;
+        }
+        .urgent{
+            background-color: #fee2e2;
+            color: #991b1b;
+        }
+        .reminder-text{
+            font-size: 1rem;
+            color: #475569;
+        }
+
+        input{
+            cursor: pointer;
+        }
+        
+        @media (max-width: 768px){
+        .container{
+            flex-direction: column;
+        }
+
+        .sidebar{
+            flex: 0 0 auto;
+            flex-direction: row;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+    }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <h2>Task Tracker</h2>
+            <p>Today</p>
+            <p>Upcomming</p>
+            <p>Important</p>
+            <p>Setting</p>
+        </nav>
+
+        <div class="main-content">
+
+            <header class="top-header">
+                <input type="text" class="search" placeholder="Search tasks...">
+                <span>Reach (Student)</span>
+            </header>
+
+            <main class="content-body">
+                <div class="card-row">
+                    <div class="cardr1">
+                        <h4>DUE TODAY</h4>
+                        <p>4 Tasks</p>
+                    </div>
+                    <div class="cardr1">
+                        <h4>COMPLETED</h4>
+                        <p>2 / 6</p>
+                    </div>
+                    <div class="cardr1">
+                        <h4>STREAK</h4>
+                        <p>5 Days</p>
+                    </div>                  
+                </div>
+                
+                <div class="task-container">
+                    <div class="task-panel">
+                        <h3>Today's Tasks</h3>
+                        <div class="task-item">
+                            <input type="checkbox">
+                            <span>Review c++ logic</span>
+                            <span class="tag urgent">Urgent</span>
+                        </div>
+                        <div class="task-item">
+                            <input type="checkbox">
+                            <span>Finish Dashboard Homework</span>
+                            <span class="tag">Homework</span>
+                        </div>
+                        <div class="task-item">
+                            <input type="checkbox">
+                            <span class="done-item">Finish Database Review</span>
+                            <span class="tag">Done</span>
+                        </div>
+                    </div>
+
+                    <div class="reminder-panel">
+                        <h3>Reminders</h3>
+                        <p class="reminder-text">• Review session tomorrow at 9 AM</p>
+                        <p class="reminder-text">• Homework submission on Friday</p>
+                    </div>
+
+                </div>            
+            </main>
+                
+        </div>
+    </div>
+</body>
+</html>
