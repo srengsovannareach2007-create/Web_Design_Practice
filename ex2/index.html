@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: black;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            padding: 1rem;
+            color: white;
+
+        }
+
+        .right{
+            display: grid;
+            justify-content: end;
+            padding-right: 0;
+            grid-template-columns: repeat(4,1fr);
+            align-items: center;
+        }
+        .logo{
+            font-weight: bold;
+            font-size: 2rem;
+        }
+
+        .hamburger {
+            display: none;
+            }
+        @media (max-width: 768px){
+            .right{
+                display: none;
+            }
+            .hamburger{
+                display: block;
+                text-align: end;
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="container">
+        <div class="logo">Logo</div>
+
+    <label class="hamburger">&#9776;</label>
+
+        <div class="right">
+            <div class="box">Home</div>
+            <div class="box">About</div>
+            <div class="box">Service</div>
+            <div class="box">Contact</div>
+        </div>
+    </nav>
+</body>
+</html>
