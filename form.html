@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial;
+            background-color: #e2e8f0;
+        }
+        .container{
+            display: flex;
+            flex-direction: column;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            background-color: white;
+            max-width: 800px;
+            margin: 2rem auto;
+            box-shadow: 0 8px 20px rgba(1, 28, 74, 0.12);
+        }
+        .header{
+            text-align: center;
+            background-color: rgb(1, 28, 74);
+            color: white;
+            padding: 1rem;
+            border-radius: 0.5rem;
+        }
+        form{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .form-group{
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        .form-select{
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;   
+            gap: 0.35rem;
+        }
+        .form-select label{
+            display: flex;
+            align-items: center;
+            gap: 0.1rem;
+        }
+        input, textarea, button{
+            padding: 1rem;
+            border: 2px solid pink;
+            border-radius:0.5rem;
+        }
+        textarea{
+            min-height: 120px;
+        }
+        button{
+            font-weight: bold;
+            color: white;
+        }
+        button, .form-select label ,input[type="radio"], input[type="checkbox"], #dob, #country{
+            cursor: pointer;
+        }
+
+        button[type="submit"] {
+        background-color: rgb(1, 28, 74);
+        }
+        button[type="submit"]:hover {
+        background-color: #198ad1;
+        }
+        button[type="reset"] {
+            background-color: #e2e8f0;
+            color: #0f172a;
+        }
+        button[type="reset"]:hover {
+            background-color: #cbd5e1;
+        }        
+        @media (max-width: 600px){
+            form{
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="header">
+            <h1>Registration Form</h1>
+            <p>Fill in the form to get start</p>
+        </div>
+
+        <form>
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="you@gmail.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter password" required>
+                </div>
+                <div class="form-group">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" required>
+                </div> 
+                
+                <div class="form-select">
+                    <span>Gender:</span>
+                    <label><input type="radio" name="gender" value="male"> Male</label>
+                    <label><input type="radio" name="gender" value="female"> Female</label>
+                </div>
+                
+                <div class="form-select">
+                    <span>Interests:</span>
+                    <label><input type="checkbox" name="interests" value="coding"> Coding</label>
+                    <label><input type="checkbox" name="interests" value="design"> Design</label>
+                    <label><input type="checkbox" name="interests" value="gaming"> Gaming</label>
+                </div>
+
+                <div class="form-group">
+                <label for="country">Country</label>
+
+                <select id="country">
+                    <option value="">Select your country</option>
+                    <option value="cambodia">Cambodia</option>
+                    <option value="usa">USA</option>
+                    <option value="uk">UK</option>
+                </select>
+                </div>
+                <div class="form-group">
+                <label for="about">About You</label>
+
+                <textarea name="about" id="about" placeholder="Tell us about your self"></textarea>
+            </div>
+
+            <button type="reset">Reset</button>
+            <button type="submit">Submit</button>
+        </form>
+        
+    </div>
+    </body>
+    </html>
